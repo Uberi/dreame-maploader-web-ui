@@ -1,5 +1,9 @@
 {
-  "dependencies": {
-    "@yao-pkg/pkg": "^5.11.0"
+  "private": true,
+  "scripts": {
+    "build": "pkg --targets node24-linuxstatic-arm64 --no-bytecode --public --output dreame-maploader-web-ui dreame-maploader-web-ui.js"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "6.24.0"
   }
 }
